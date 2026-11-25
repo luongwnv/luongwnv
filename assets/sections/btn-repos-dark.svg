@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="64" viewBox="0 0 300 64" role="img">
+<title>Browse repositories</title>
+<defs></defs>
+<rect x="1" y="1" width="298" height="62" fill="none" stroke="#f0f6fc" stroke-width="2" />
+<text x="32" y="41" font-family="'Be Vietnam Pro', Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="0" fill="#f0f6fc" text-anchor="start">Browse repositories</text>
+<path d="M250 38.0 L262 26.0 M253 26.0 H262 V35.0" fill="none" stroke="#f0f6fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

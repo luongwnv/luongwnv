@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img">
+<title>Luong Nguyen - Software Engineer</title>
+<defs></defs>
+<text x="0" y="34" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="400" letter-spacing="0" fill="#6e7681" text-anchor="start">~/luongwnv $ whoami</text>
+<text x="-3" y="118" font-family="'Be Vietnam Pro', Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="72" font-weight="500" letter-spacing="-3" fill="#f0f6fc" text-anchor="start">LUONG NGUYEN</text>
+<text x="-3" y="198" font-family="'Be Vietnam Pro', Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="72" font-weight="500" letter-spacing="-3" fill="#f0883e" text-anchor="start">SOFTWARE ENGINEER</text>
+<text x="0" y="270" font-family="'Be Vietnam Pro', Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0" fill="#9198a1" text-anchor="start">Building reliable applications with Node.js, Go, Rust</text>
+<text x="0" y="304" font-family="'Be Vietnam Pro', Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="23" font-weight="400" letter-spacing="0" fill="#9198a1" text-anchor="start">and TypeScript, from API design to production.</text>
+<path d="M850 180 L920 110 L1200 110 L1200 346 Q1200 360 1186 360 L850 360 Z" fill="#0b0e13" stroke="#2a313c" />
+<text x="882" y="198" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#7d8590">export const </tspan><tspan fill="#f0f6fc">me = {</tspan></text>
+<text x="882" y="224" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#b1bac4">  role: </tspan><tspan fill="#f0f6fc">&quot;engineer&quot;</tspan><tspan fill="#b1bac4">,</tspan></text>
+<text x="882" y="250" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#b1bac4">  focus: </tspan><tspan fill="#f0f6fc">&quot;backend&quot;</tspan><tspan fill="#b1bac4">,</tspan></text>
+<text x="882" y="276" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#b1bac4">  stack: [</tspan><tspan fill="#f0f6fc">&quot;node&quot;</tspan><tspan fill="#b1bac4">, </tspan><tspan fill="#f0f6fc">&quot;go&quot;</tspan><tspan fill="#b1bac4">,</tspan></text>
+<text x="882" y="302" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#f0f6fc">    &quot;rust&quot;</tspan><tspan fill="#b1bac4">, </tspan><tspan fill="#f0f6fc">&quot;ts&quot;</tspan><tspan fill="#b1bac4">],</tspan></text>
+<text x="882" y="328" font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve"><tspan fill="#b1bac4">};</tspan></text>
+</svg>

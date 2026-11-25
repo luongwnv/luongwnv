@@ -12,7 +12,7 @@ Brand logos are stored locally so the profile README does not depend on third-pa
 
 ## Display adjustments
 
-SVG root dimensions are set to 50 × 50 so Markdown previews that override image height still render compact icons. Rust, Kafka, AWS, and LangChain have variants for dark backgrounds.
+SVG root dimensions are set to 50 × 50 so Markdown previews that override image height still render compact icons. Rust, Kafka, AWS, LangChain, and Bash have variants for dark backgrounds.
 
 Microservices, event-driven architecture, distributed systems, API design, WebSockets, CI/CD, and AI integration use custom SVG illustrations. These depict concepts and are not brand logos.
 
