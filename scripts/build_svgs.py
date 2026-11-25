@@ -277,10 +277,10 @@ def expertise(t):
         cx = (i % 3) * (cw + gap)
         cy = head + (i // 3) * (ch + gap)
         body.append(card(round(cx), cy, round(cw), ch, i + 1, data, t))
-    body.append(text(0, tools_y + 46, "DAILY TOOLS", 24, t["muted"], weight=600, family=MONO, spacing=3))
-    tools = [icon(name, 250 + i * 62, tools_y + 16, 42, t["dark_icons"]) for i, name in enumerate(TOOLS)]
+    body.append(text(0, tools_y + 45, "Daily tools", 23, t["muted"]))
+    tools = [icon(name, 150 + i * 62, tools_y + 16, 42, t["dark_icons"]) for i, name in enumerate(TOOLS)]
     body.append(f'<g filter="url(#gray)" opacity="0.9">{"".join(tools)}</g>')
-    body.append(f'<path d="M590 {tools_y + 38} H1200" stroke="{t["card_stroke"]}" stroke-width="1.5" />')
+    body.append(f'<path d="M490 {tools_y + 38} H1200" stroke="{t["card_stroke"]}" stroke-width="1.5" />')
     return svg_doc(w, h, "Core expertise", "\n".join(body), defs=gray_filter(t) + card_gradient(t))
 
 
