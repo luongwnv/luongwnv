@@ -195,13 +195,9 @@ def svg_doc(width, height, title, body, defs=""):
 
 
 def gray_filter(t):
-    lift = (
-        '<feComponentTransfer><feFuncR type="linear" slope="0.55" intercept="0.42" />'
-        '<feFuncG type="linear" slope="0.55" intercept="0.42" /><feFuncB type="linear" slope="0.55" intercept="0.42" /></feComponentTransfer>'
-        if t["dark_icons"]
-        else ""
-    )
-    return f'<filter id="gray"><feColorMatrix type="saturate" values="0" />{lift}</filter>'
+    func = 'type="linear" slope="0.52" intercept="0.46"' if t["dark_icons"] else 'type="gamma" amplitude="1" exponent="2.6" offset="0"'
+    tone = f'<feComponentTransfer><feFuncR {func} /><feFuncG {func} /><feFuncB {func} /></feComponentTransfer>'
+    return f'<filter id="gray"><feColorMatrix type="saturate" values="0" />{tone}</filter>'
 
 
 def card_gradient(t):
@@ -236,20 +232,17 @@ def hero(t):
 
 def card(x, y, w, h, index, data, t):
     out = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="url(#card)" stroke="{t["card_stroke"]}" />']
-    out.append(text(x + 28, y + 64, str(index), 30, t["ink"], weight=700))
-    px, py = x + w - 44, y + 54
-    out.append(f'<path d="M{px - 11} {py} H{px + 11} M{px} {py - 11} V{py + 11}" stroke="{t["ink"]}" stroke-width="1.8" stroke-linecap="round" />')
-    out.append(text(x + 28, y + 128, data["title"], 33, t["ink"], weight=500, spacing=-0.5))
+    out.append(text(x + 28, y + 66, data["title"], 33, t["ink"], weight=500, spacing=-0.5))
     for i, line in enumerate(data["desc"]):
-        out.append(text(x + 28, y + 172 + i * 31, line, 21, t["muted"]))
+        out.append(text(x + 28, y + 110 + i * 31, line, 21, t["muted"]))
     size, gap, per_row = 34, 10, 7
     icons = []
     for i, name in enumerate(data["icons"]):
         ix = x + 28 + (i % per_row) * (size + gap)
-        iy = y + 226 + (i // per_row) * (size + 8)
+        iy = y + 164 + (i // per_row) * (size + 8)
         icons.append(icon(name, ix, iy, size, t["dark_icons"]))
-    out.append(f'<g filter="url(#gray)" opacity="0.9">{"".join(icons)}</g>')
-    left, top, right, bottom = x + 112, y + 312, x + w, y + h
+    out.append(f'<g filter="url(#gray)">{"".join(icons)}</g>')
+    left, top, right, bottom = x + 112, y + 250, x + w, y + h
     clip_id = f"clip{index}"
     shape = cut_shape(left, top, right, bottom, 84, 14)
     out.append(f'<clipPath id="{clip_id}"><path d="{shape}" /></clipPath>')
@@ -263,7 +256,7 @@ def expertise(t):
     w = 1200
     gap = 20
     cw = (w - 2 * gap) / 3
-    ch = 560
+    ch = 498
     head = 230
     rows = 2
     tools_y = head + rows * (ch + gap) + 20
@@ -279,7 +272,7 @@ def expertise(t):
         body.append(card(round(cx), cy, round(cw), ch, i + 1, data, t))
     body.append(text(0, tools_y + 45, "Daily tools", 23, t["muted"]))
     tools = [icon(name, 150 + i * 62, tools_y + 16, 42, t["dark_icons"]) for i, name in enumerate(TOOLS)]
-    body.append(f'<g filter="url(#gray)" opacity="0.9">{"".join(tools)}</g>')
+    body.append(f'<g filter="url(#gray)">{"".join(tools)}</g>')
     body.append(f'<path d="M490 {tools_y + 38} H1200" stroke="{t["card_stroke"]}" stroke-width="1.5" />')
     return svg_doc(w, h, "Core expertise", "\n".join(body), defs=gray_filter(t) + card_gradient(t))
 
